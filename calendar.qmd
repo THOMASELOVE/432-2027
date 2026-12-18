@@ -1,0 +1,57 @@
+---
+title: "Calendar for 432: Spring 2027"
+date-modified: last-modified
+---
+
+432 is scheduled to include a total of 24 main class sessions, as listed below. **TBA** session details are to be announced.
+
+## January 2027
+
+Note that 432 begins on 2027-01-19. Dr. Love will be away the week of January 11-15.
+
+Class | Date | Description
+:-----: | :--------: | :---------------------------
+Class 01 | 2027-01-19 | First Class for the semester.
+Class 02 | 2027-01-21
+Class 03 | 2027-01-26
+Class 04 | 2027-01-28
+
+## February 2027
+
+Class | Date | Description
+:-----: | :--------: | :---------------------------
+Class 05 | 2027-02-02 
+Class 06 | 2027-02-04
+**TBA** | 2027-02-09 | Session details to be announced
+Class 07 | 2027-02-11
+Class 08 | 2027-02-16
+Class 09 | 2027-02-18
+Class 10 | 2027-02-23
+Class 11 | 2027-02-25
+
+## March 2027
+
+Class | Date | Description
+:-----: | :--------: | :---------------------------
+Class 12 | 2027-03-02 
+**TBA** | 2027-03-04 | Session details to be announced
+*Break* | 2027-03-09 | CWRU Spring Break. No 432 class.
+*Break* | 2027-03-11 | CWRU Spring Break. No 432 class.
+Class 13 | 2027-03-16
+Class 14 | 2027-03-18
+Class 15 | 2027-03-23
+Class 16 | 2027-03-25
+Class 17 | 2027-03-30
+
+## April 2027
+
+Class | Date | Description
+:-----: | :--------: | :---------------------------
+Class 18 | 2027-04-01
+Class 19 | 2027-04-06
+Class 20 | 2027-04-08
+Class 21 | 2027-04-13
+Class 22 | 2027-04-15
+Class 23 | 2027-04-20
+Class 24 | 2027-04-22 | Final class for the semester.
+

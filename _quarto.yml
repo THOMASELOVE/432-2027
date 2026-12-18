@@ -1,0 +1,78 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "432-2027"
+  announcement: 
+    icon: calendar-check
+    dismissable: true
+    content: "432 begins Tuesday 2027-01-19 at 1 PM in E321-323 Robbins at CWRU School of Medicine."
+    type: warning
+    position: below-navbar
+  margin-header: |
+    ![](/cwru_logo_200.png)
+  page-footer: "Spring 2027: PQHS/CRSP/MPHP 432 at CWRU with Professor Love"
+  navbar:
+    background: "#09143A"
+    search: true
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Calendar"
+        href: calendar.qmd
+    #  - text: "Syllabus"
+    #    href: https://thomaselove.github.io/432-syllabus-2027/
+    #  - text: "Notes"
+   #     href: https://thomaselove.github.io/432-book/
+   #   - text: "Software"
+   #     href: software.qmd
+   #   - text: "Get Data"
+  #      href: https://github.com/THOMASELOVE/432-data
+  #    - text: "Labs"
+  #      menu: 
+   #       - lab1.qmd
+    #      - lab2.qmd
+    #      - lab3.qmd
+    #      - lab4.qmd
+    #      - lab5.qmd
+    #      - lab6.qmd
+    #      - lab7.qmd
+#      - text: "Projects"
+ #       menu: 
+ #         - projA.qmd
+ #         - projB.qmd
+ #     - text: "Quizzes"
+ #       menu: 
+ #         - quiz1.qmd
+ #         - quiz2.qmd
+ #     - text: "Sources"
+ #       href: https://github.com/THOMASELOVE/432-sources
+    right:
+#      - text: "Key Links"
+#        menu: 
+#        - text: "432-Data page"
+#          href: https://github.com/THOMASELOVE/432-data
+#        - text: "Minute Papers"
+#          href: https://github.com/THOMASELOVE/432-minute-2026
+#        - text: "Canvas"
+#          href: https://canvas.case.edu
+#        - text: "Shared Google Drive"
+#          href: google.qmd
+#        - text: "432 Classes pages"
+#          href: https://github.com/THOMASELOVE/432-classes-2026/tree/main
+      - text: "Contact Us"
+        href: contact.qmd
+
+format:
+  html:
+    theme: 
+      light: pulse
+      dark: cyborg
+    date-format: iso
+    toc: true
+    code-overflow: wrap
+    link-external-icon: true
+    link-external-newwindow: true
+
+editor: source
