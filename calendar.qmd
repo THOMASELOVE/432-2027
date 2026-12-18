@@ -55,3 +55,7 @@ Class 22 | 2027-04-15
 Class 23 | 2027-04-20
 Class 24 | 2027-04-22 | Final class for the semester.
 
+## End of Semester
+
+- Reading Days are April 27-28
+- Final Examination to be scheduled between April 29 and May 6
